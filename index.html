@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>German Medical Help e.V. – Medizinische Hilfe in Krankheits- und Katastrophenfällen</title>
+<meta name="description" content="German Medical Help e.V. aus Neuss: kostenlose Gesichtschirurgie, Medizingeräte und Katastrophenhilfe – seit 2005. Helfen Sie uns weiter zu helfen!">
+<meta property="og:title" content="German Medical Help e.V. – Helfen Sie uns weiter zu helfen!">
+<meta property="og:description" content="Medizinische Hilfe in Krankheits- und Katastrophenfällen – seit 2005 aus Neuss.">
+<meta property="og:image" content="img/team-einsatz.jpg">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#111;--red:#DD0000;--gold:#FFCC00;--ink:#1d1f22;--muted:#5d646b;--line:#e6e8eb;--bg:#fafaf8;--steel:#8a9095;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.flagbar{height:6px;background:linear-gradient(90deg,var(--black) 0 33.3%,var(--red) 33.3% 66.6%,var(--gold) 66.6%)}
+.draft{background:#fff7d6;color:#6b5600;font-size:13px;text-align:center;padding:6px 12px;border-bottom:1px solid #f0e2a8}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.nav .logo img{height:50px}
+.nav nav{display:flex;gap:26px;font-weight:500;font-size:15px}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--red)}
+.nav .right{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;padding:6px 11px;font:600 13px Inter;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--black);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:15px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 8px 24px rgba(221,0,0,.25)}
+.btn.ghost{border-color:#fff;color:#fff}
+.btn.dark{background:var(--black);color:#fff}
+.menu-t{display:none;background:none;border:0;font-size:26px;cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/team-einsatz.jpg) center/cover}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,10,12,.9) 0%,rgba(10,10,12,.75) 50%,rgba(10,10,12,.35) 100%)}
+.hero .wrap{position:relative;padding-top:60px;padding-bottom:60px}
+.hero .kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#f2f2f2;margin-bottom:22px}
+.hero .kicker i{display:inline-block;width:30px;height:4px;background:linear-gradient(90deg,var(--black) 0 33%,var(--red) 33% 66%,var(--gold) 66%)}
+.hero h1{font-family:'Libre Baskerville',serif;font-size:clamp(36px,5.6vw,68px);line-height:1.08;max-width:820px;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:620px;color:#e7e7e7;margin-bottom:34px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:64px;max-width:860px}
+.stat{border-left:3px solid var(--gold);padding-left:14px}
+.stat b{display:block;font-family:'Archivo Black';font-size:32px;line-height:1.1}
+.stat span{font-size:14px;color:#d8d8d8}
+/* sections */
+section{padding:96px 0}
+.eyebrow{color:var(--red);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:12px}
+h2{font-family:'Libre Baskerville',serif;font-size:clamp(28px,3.4vw,42px);line-height:1.18;margin-bottom:18px}
+.lead{font-size:19px;color:var(--muted);max-width:720px}
+.grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.story p{margin-bottom:16px;color:#33373b}
+.quote{font-family:'Libre Baskerville',serif;font-size:21px;border-left:4px solid var(--red);padding:6px 0 6px 20px;margin:26px 0;color:var(--ink)}
+.quote small{display:block;font-family:Inter;font-size:14px;color:var(--muted);margin-top:8px}
+.photo-stack{position:relative}
+.photo-stack img{border-radius:var(--r);box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.photo-stack img.small{position:absolute;width:52%;right:-18px;bottom:-40px;border:6px solid #fff}
+/* cards */
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.card::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--black) 0 33.3%,var(--red) 33.3% 66.6%,var(--gold) 66.6%);opacity:0;transition:opacity .25s}
+.card:hover::before{opacity:1}
+.card .ic{width:52px;height:52px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:26px;margin-bottom:18px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15.5px}
+/* timeline */
+.timeline{position:relative;margin-top:50px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--black),var(--red),var(--gold))}
+.tl{position:relative;margin-bottom:34px}
+.tl::before{content:"";position:absolute;left:-31px;top:6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--red)}
+.tl .y{font-family:'Archivo Black';font-size:22px;color:var(--black)}
+.tl h3{font-size:18px;margin:2px 0 4px}
+.tl p{color:var(--muted);font-size:15.5px;max-width:720px}
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;gap:18px;align-items:flex-start}
+.av{flex:0 0 auto;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:'Archivo Black';font-size:22px;color:#fff;background:linear-gradient(160deg,#222 0 33%,var(--red) 33% 66%,#e0b300 66%)}
+.person h3{font-size:17px;line-height:1.3}
+.person .role{color:var(--red);font-weight:600;font-size:14px;margin:3px 0 6px}
+.person p{color:var(--muted);font-size:14.5px}
+.person.lead-p{grid-column:span 3;padding:34px;background:linear-gradient(120deg,#fff 60%,#fff8d9)}
+.person.lead-p .av{width:96px;height:96px;font-size:34px}
+.person.lead-p h3{font-size:24px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px;margin-top:44px}
+.gallery figure{position:relative;overflow:hidden;border-radius:14px;cursor:zoom-in}
+.gallery figure.w2{grid-column:span 2}.gallery figure.h2{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-size:13.5px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:100;padding:30px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-height:90vh;border-radius:10px}
+/* press */
+.press{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.pr{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.pr:hover{border-color:var(--red);transform:translateY(-3px)}
+.pr .src{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pr h3{font-family:'Libre Baskerville',serif;font-size:18px;line-height:1.35}
+.pr p{font-size:14.5px;color:var(--muted);flex:1}
+.pr .more{color:var(--red);font-weight:600;font-size:14px}
+/* donate */
+.donate{background:var(--black);color:#fff;position:relative;overflow:hidden}
+.donate::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,204,0,.22),transparent 70%)}
+.donate h2{color:#fff}
+.donate .lead{color:#c9c9c9}
+.iban{margin-top:30px;background:#1c1d20;border:1px solid #2c2e33;border-radius:var(--r);padding:28px;max-width:560px;position:relative;z-index:1}
+.iban .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #2c2e33;font-size:16px}
+.iban .row:last-of-type{border:0}
+.iban .row span{color:#9aa0a6}
+.iban .row b{font-family:ui-monospace,Consolas,monospace;letter-spacing:.04em;text-align:right}
+.copy{margin-top:16px;background:var(--gold);color:#111;border:0}
+.hands{display:flex;align-items:center;justify-content:center}
+.hands svg{width:100%;max-width:440px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.vcard img{height:64px;margin-bottom:22px}
+.vcard .name{font-size:14px;color:var(--muted)}
+.vcard .name b{color:var(--ink);font-size:17px}
+.vcard ul{list-style:none;margin-top:16px}
+.vcard li{display:flex;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.vcard li:last-child{border:0}
+.vcard li a{text-decoration:none}.vcard li a:hover{color:var(--red)}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:340px}
+.map iframe{width:100%;height:100%;min-height:340px;border:0}
+footer{background:#0c0c0d;color:#9aa0a6;padding:44px 0 30px;font-size:14px}
+footer .f{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer img{height:44px;filter:invert(1) grayscale(1) brightness(1.6);margin-bottom:10px}
+footer a{color:#d0d0d0}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:960px){
+  .nav nav{display:none;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;padding:18px 24px;border-bottom:1px solid var(--line)}
+  .nav nav.open{display:flex}.menu-t{display:block}
+  .grid2,.contact-grid{grid-template-columns:1fr}
+  .cards,.team,.press{grid-template-columns:1fr 1fr}
+  .person.lead-p{grid-column:span 2}
+  .gallery{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .photo-stack img.small{right:8px}
+}
+@media (max-width:600px){
+  .cards,.team,.press{grid-template-columns:1fr}.person.lead-p{grid-column:auto;flex-direction:column}
+  .nav .btn.red{display:none}section{padding:70px 0}
+  .gallery{grid-auto-rows:160px}
+}
+</style>
+</head>
+<body>
+<div class="draft" data-i18n="draft">Entwurf / Konzept – erstellt von D-Bridge e.V. für German Medical Help e.V. Inhalte bitte vor Veröffentlichung prüfen.</div>
+<div class="flagbar"></div>
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><img src="logo.svg" alt="GMH – German Medical Help"></a>
+    <nav id="nav">
+      <a href="#ueber" data-i18n="n1">Über uns</a>
+      <a href="#hilfe" data-i18n="n2">Unsere Hilfe</a>
+      <a href="#team" data-i18n="n3">Team</a>
+      <a href="#presse" data-i18n="n4">Presse</a>
+      <a href="#kontakt" data-i18n="n5">Kontakt</a>
+    </nav>
+    <div class="right">
+      <div class="lang"><button data-l="de" class="on">DE</button><button data-l="en">EN</button></div>
+      <a href="#spenden" class="btn red" data-i18n="donate">Jetzt spenden</a>
+      <button class="menu-t" aria-label="Menü" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="bg"></div>
+  <div class="wrap">
+    <div class="kicker reveal"><i></i><span data-i18n="kicker">Medizinische Hilfe in Krankheits- und Katastrophenfällen</span></div>
+    <h1 class="reveal" data-i18n-html="h1">Helfen Sie uns <em>weiter zu helfen!</em></h1>
+    <p class="reveal" data-i18n="heroP">Seit 2005 bringen wir aus Neuss heraus Ärztinnen und Ärzte, Medikamente und medizinische Geräte dorthin, wo Menschen nach Krankheit, Unfall oder Katastrophe sonst keine Hilfe bekommen.</p>
+    <div class="cta reveal">
+      <a href="#spenden" class="btn red" data-i18n="donate">Jetzt spenden</a>
+      <a href="#ueber" class="btn ghost" data-i18n="more">Mehr erfahren</a>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b data-count="2005">2005</b><span data-i18n="s1">gegründet nach dem Erdbeben in Pakistan</span></div>
+      <div class="stat"><b>e.V.</b><span data-i18n="s2">gemeinnütziger Verein, AG Neuss VR 2770</span></div>
+      <div class="stat"><b>20+</b><span data-i18n="s3">Jahre Hilfe aus Neuss</span></div>
+      <div class="stat"><b>1.600+</b><span data-i18n="s4">Unterstützer auf Facebook</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="ueber">
+  <div class="wrap grid2">
+    <div class="story">
+      <div class="eyebrow reveal" data-i18n="e1">Unsere Geschichte</div>
+      <h2 class="reveal" data-i18n="h2a">Aus einem Anruf während des Bebens wurde eine Stiftung</h2>
+      <p class="reveal" data-i18n="p1">Im Oktober 2005 bebte in Pakistan die Erde. Der Neusser Unternehmer Khawer Klein telefonierte gerade mit seiner Familie in Islamabad, als die Erdstöße begannen. Seine Familie überlebte – viele andere nicht.</p>
+      <p class="reveal" data-i18n="p2">Innerhalb weniger Tage mobilisierte er Freunde und Ärzte: Dr. Dr. Ali Reza Ghassemi, Gesichts- und Kieferchirurg aus Aachen, brachte Kollegen mit. Mitte Oktober flog das Team nach Islamabad. So entstand German Medical Help.</p>
+      <blockquote class="quote reveal"><span data-i18n="q">„Ich hatte damals Glück. Meine Familie hat überlebt. Aber viele andere Menschen sind umgekommen.“</span><small>Khawer Klein, Stifter</small></blockquote>
+      <p class="reveal" data-i18n="p3">Heute ist German Medical Help ein eingetragener, gemeinnütziger Verein. Jede Spende soll vollständig den Menschen vor Ort zugutekommen.</p>
+    </div>
+    <div class="photo-stack reveal">
+      <img src="img/hilfe-verteilung.jpg" alt="Verteilung von Hilfsgütern aus dem GMH-Fahrzeug">
+      <img class="small" src="img/sommerfest-3.jpg" alt="Treffen von Unterstützern">
+    </div>
+  </div>
+</section>
+
+<section id="hilfe" class="alt">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="e2">Unsere Hilfe</div>
+    <h2 class="reveal" data-i18n="h2b">Was wir tun</h2>
+    <p class="lead reveal" data-i18n="lead2">Kostenlose oder günstige Behandlung, Geräte für Kliniken und schnelle Hilfe im Katastrophenfall – mit einem Netzwerk aus Ärzten, Partnern und Ehrenamtlichen.</p>
+    <div class="cards">
+      <div class="card reveal"><div class="ic">🩺</div><h3 data-i18n="c1t">Gesichtschirurgie</h3><p data-i18n="c1">Operationseinsätze, besonders bei Lippen-Kiefer-Gaumenspalten und nach Unfällen – mit erfahrenen Mund-, Kiefer- und Gesichtschirurgen.</p></div>
+      <div class="card reveal"><div class="ic">🏥</div><h3 data-i18n="c2t">Geräte &amp; Medikamente</h3><p data-i18n="c2">Wir vermitteln medizinische Geräte und Medikamente an Kliniken vor Ort – von Blutanalysegeräten bis zur kompletten Zahnarztpraxis.</p></div>
+      <div class="card reveal"><div class="ic">🌊</div><h3 data-i18n="c3t">Katastrophenhilfe</h3><p data-i18n="c3">Schnelle Hilfe nach Erdbeben und Überschwemmungen: Hilfsgüter, Babynahrung, warme Decken und medizinische Versorgung.</p></div>
+      <div class="card reveal"><div class="ic">🎓</div><h3 data-i18n="c4t">Aus- und Weiterbildung</h3><p data-i18n="c4">Fachliche und finanzielle Unterstützung für medizinisches Personal vor Ort, damit Hilfe auch nach dem Einsatz weitergeht.</p></div>
+      <div class="card reveal"><div class="ic">🤝</div><h3 data-i18n="c5t">Hilfe in Deutschland</h3><p data-i18n="c5">Wir geben weiter, was zu schade zum Wegwerfen ist – etwa das Inventar eines Kaufhauses an Vereine, Schulen und Feuerwehren.</p></div>
+      <div class="card reveal"><div class="ic">✍️</div><h3 data-i18n="c6t">Menschenrechte</h3><p data-i18n="c6">Wir unterstützen Kampagnen für verfolgte Menschen, zuletzt den Briefmarathon für Imaan Mazari und Hadi Ali Chattha.</p><p style="margin-top:10px"><a href="https://d-bridge-it.github.io/free-imaan-hadi/" style="color:var(--red);font-weight:600;text-decoration:none" data-i18n="sign">Jetzt unterschreiben →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="e3">Meilensteine</div>
+    <h2 class="reveal" data-i18n="h2c">Über 20 Jahre Hilfe</h2>
+    <div class="timeline">
+      <div class="tl reveal"><div class="y">2005</div><h3 data-i18n="t1t">Erdbeben in Pakistan – der erste Einsatz</h3><p data-i18n="t1">Ein Team aus Gesichtschirurgen aus Aachen und Bad Neuenahr fliegt mit Khawer Klein nach Islamabad. Die Stiftung German Medical Help entsteht.</p></div>
+      <div class="tl reveal"><div class="y">2011</div><h3 data-i18n="t2t">Flutkatastrophe und Dengue-Fieber</h3><p data-i18n="t2">Das Gesundheitsministerium der Provinz Punjab bittet um Blutanalysegeräte. GMH sucht Spender und Kliniken, die Geräte abgeben.</p></div>
+      <div class="tl reveal"><div class="y">2014</div><h3 data-i18n="t3t">Eintragung als Verein</h3><p data-i18n="t3">German Medical Help e.V. wird beim Amtsgericht Neuss eingetragen (VR 2770).</p></div>
+      <div class="tl reveal"><div class="y">2020</div><h3 data-i18n="t4t">Kaufhof-Inventar für die Region</h3><p data-i18n="t4">In Neubrandenburg vermittelt GMH zusammen mit dem Nordkurier das Inventar eines leeren Kaufhauses an Dutzende Vereine und Verbände.</p></div>
+      <div class="tl reveal"><div class="y">2025</div><h3 data-i18n="t5t">Neuer Vorstand</h3><p data-i18n="t5">Wasiq Shabaz Khan, Naeem Mohammad und Kulwant Singh verstärken den Vorstand an der Seite von Khawer Klein.</p></div>
+      <div class="tl reveal"><div class="y">2026</div><h3 data-i18n="t6t">Zahnarztpraxis &amp; Briefmarathon</h3><p data-i18n="t6">GMH vermittelt eine komplett ausgestattete Zahnarztpraxis aus Köln und sammelt Unterschriften für Imaan Mazari und Hadi Ali Chattha.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="alt">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="e4">Menschen hinter GMH</div>
+    <h2 class="reveal" data-i18n="h2d">Stifter, Treuhänder und Team</h2>
+    <div class="team">
+      <div class="person lead-p reveal"><div class="av">KK</div><div><h3>Khawer Klein</h3><div class="role" data-i18n="r1">Gründer &amp; Stifter · Zahntechniker</div><p data-i18n="b1">Neusser Unternehmer mit pakistanischen Wurzeln. Gründete German Medical Help 2005 nach dem Erdbeben in Pakistan und leitet seitdem die Hilfsprojekte – von OP-Einsätzen bis zur Vermittlung von Praxis-Ausstattung.</p></div></div>
+      <div class="person reveal"><div class="av">WB</div><div><h3>Dr. Wolfgang Boochs</h3><div class="role" data-i18n="r2">Treuhänder · Steuerfachanwalt</div><p data-i18n="b2">Rechtsanwalt und Steuerberater aus Willich. Wacht als Treuhänder über die Verwendung der Spenden.</p></div></div>
+      <div class="person reveal"><div class="av">AG</div><div><h3>PD Dr. Dr. Ali Reza Ghassemi</h3><div class="role" data-i18n="r3">Leiter des medizinischen Teams</div><p data-i18n="b3">Assoc. Prof., MD, DMD – Facharzt für Mund-, Kiefer- und plastische Gesichtschirurgie. Leitet die Operationseinsätze.</p></div></div>
+      <div class="person reveal"><div class="av">WK</div><div><h3>Wasiq Shabaz Khan</h3><div class="role" data-i18n="r4">Mitstifter · Vorstand</div><p data-i18n="b4">Von Anfang an dabei und seit 2025 im Vorstand des Vereins.</p></div></div>
+      <div class="person reveal"><div class="av">NM</div><div><h3>Naeem Mohammad</h3><div class="role" data-i18n="r5">Vorstand</div><p data-i18n="b5">Seit 2025 im Vorstand von German Medical Help e.V.</p></div></div>
+      <div class="person reveal"><div class="av">KS</div><div><h3>Kulwant Singh</h3><div class="role" data-i18n="r5">Vorstand</div><p data-i18n="b5">Seit 2025 im Vorstand von German Medical Help e.V.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="e5">Einblicke</div>
+    <h2 class="reveal" data-i18n="h2e">Gemeinsam unterwegs</h2>
+    <div class="gallery">
+      <figure class="w2 h2 reveal"><img src="img/team-einsatz.jpg" alt="" loading="lazy"><figcaption data-i18n="g1">Team und Helfer am GMH-Fahrzeug</figcaption></figure>
+      <figure class="reveal"><img src="img/hilfe-verteilung.jpg" alt="" loading="lazy"><figcaption data-i18n="g2">Verteilung von Hilfsgütern</figcaption></figure>
+      <figure class="reveal"><img src="img/praxis-geraete-1.jpg" alt="" loading="lazy"><figcaption data-i18n="g3">Praxis-Ausstattung zur Spende</figcaption></figure>
+      <figure class="w2 reveal"><img src="img/sommerfest-gruppe.jpg" alt="" loading="lazy"><figcaption data-i18n="g4">Treffen von Freunden und Unterstützern</figcaption></figure>
+      <figure class="reveal"><img src="img/sommerfest-1.jpg" alt="" loading="lazy"><figcaption data-i18n="g5">Begegnung im Garten</figcaption></figure>
+      <figure class="reveal"><img src="img/praxis-geraete-2.jpg" alt="" loading="lazy"><figcaption data-i18n="g6">Medizintechnik für Kliniken vor Ort</figcaption></figure>
+      <figure class="w2 reveal"><img src="img/sommerfest-2.jpg" alt="" loading="lazy"><figcaption data-i18n="g7">Gemeinsam für den guten Zweck</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="presse" class="alt">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="e6">Presse &amp; Netzwerk</div>
+    <h2 class="reveal" data-i18n="h2f">Über uns berichtet</h2>
+    <div class="press">
+      <a class="pr reveal" href="https://www.openpr.de/news/593244/Hilfe-fuer-Pakistan-kommt-aus-Neuss.html" target="_blank" rel="noopener"><span class="src">openPR · 09.12.2011</span><h3>Hilfe für Pakistan kommt aus Neuss</h3><p data-i18n="pr1">Wie aus dem Erdbeben 2005 die Stiftung entstand und warum Kliniken im Punjab dringend Blutanalysegeräte brauchten.</p><span class="more" data-i18n="read">Artikel lesen →</span></a>
+      <a class="pr reveal" href="https://www.nordkurier.de/regional/neubrandenburg/der-letzte-rest-von-neubrandenburgs-kaufhof-ist-heiss-begehrt-1164368" target="_blank" rel="noopener"><span class="src">Nordkurier · 25.11.2020</span><h3>Der letzte Rest von Neubrandenburgs Kaufhof ist heiß begehrt</h3><p data-i18n="pr2">Khawer Klein gibt das Inventar eines leeren Kaufhauses an Vereine, Schulen und Feuerwehren der Region weiter.</p><span class="more" data-i18n="read">Artikel lesen →</span></a>
+      <a class="pr reveal" href="https://www.facebook.com/germanmedicalhelpde/" target="_blank" rel="noopener"><span class="src">Facebook · German Medical Help</span><h3 data-i18n="pr3t">Aktuelles aus unseren Projekten</h3><p data-i18n="pr3">Einsätze, Spendenaufrufe und Neuigkeiten, zum Beispiel die Weitergabe einer kompletten Zahnarztpraxis aus Köln.</p><span class="more" data-i18n="follow">Folgen →</span></a>
+    </div>
+    <p class="reveal" style="margin-top:30px;color:var(--muted);font-size:15px" data-i18n="partners">Partner und Kontakte: Weltbrücke e.V. (OP-Einsatz in Islamabad), action medeor, Grünhelme e.V., Amnesty International (Briefmarathon).</p>
+  </div>
+</section>
+
+<section id="spenden" class="donate">
+  <div class="wrap grid2">
+    <div>
+      <div class="eyebrow" style="color:var(--gold)" data-i18n="e7">Spenden</div>
+      <h2 data-i18n="h2g">Helfen Sie uns weiter zu helfen!</h2>
+      <p class="lead" data-i18n="lead7">Mit Ihrer Spende finanzieren Sie Operationen, Medikamente und Geräte für Menschen, die sich keine Behandlung leisten können.</p>
+      <div class="iban">
+        <div class="row"><span data-i18n="acc">Spendenkonto</span><b>GMH · Sparkasse Neuss</b></div>
+        <div class="row"><span>IBAN</span><b id="iban">DE84 3055 0000 0093 3511 38</b></div>
+        <div class="row"><span>Swift-BIC</span><b>WELADEDN</b></div>
+        <button class="btn copy" id="copy" data-i18n="copy">IBAN kopieren</button>
+      </div>
+    </div>
+    <div class="hands" aria-hidden="true">
+      <svg viewBox="0 0 400 300"><circle cx="200" cy="150" r="120" fill="none" stroke="#2c2e33" stroke-width="2"/><circle cx="200" cy="150" r="80" fill="none" stroke="#2c2e33" stroke-width="2"/>
+        <text x="200" y="168" text-anchor="middle" font-family="Archivo Black,Arial Black" font-size="64" fill="#fff">GMH</text>
+        <rect x="128" y="186" width="48" height="6" fill="#444"/><rect x="176" y="186" width="48" height="6" fill="#DD0000"/><rect x="224" y="186" width="48" height="6" fill="#FFCC00"/></svg>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="e8">Kontakt</div>
+    <h2 class="reveal" data-i18n="h2h">Sprechen Sie uns an</h2>
+    <div class="contact-grid">
+      <div class="vcard reveal">
+        <img src="logo.svg" alt="GMH">
+        <div class="name"><span data-i18n="founder">Founder / Stifter</span>: <b>Khawer Klein</b></div>
+        <ul>
+          <li>📍 <span>Gladbacher Str. 11 · 41462 Neuss</span></li>
+          <li>☎️ <a href="tel:+492131129955">+49 (0) 2131-129955</a></li>
+          <li>📱 <a href="tel:+491716447070">+49 (0) 171-6447070</a></li>
+          <li>✉️ <a href="mailto:Klein@germanmedicalhelp.de">Klein@germanmedicalhelp.de</a></li>
+          <li>🌐 <a href="http://www.germanmedicalhelp.de">www.germanmedicalhelp.de</a></li>
+          <li>👍 <a href="https://www.facebook.com/germanmedicalhelpde/" target="_blank" rel="noopener">facebook.com/germanmedicalhelpde</a></li>
+        </ul>
+        <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap">
+          <a class="btn red" href="https://wa.me/491716447070" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn dark" href="mailto:Klein@germanmedicalhelp.de" data-i18n="mail">E-Mail schreiben</a>
+        </div>
+      </div>
+      <div class="map reveal"><iframe loading="lazy" title="Karte" src="https://maps.google.com/maps?q=Gladbacher%20Str.%2011%2C%2041462%20Neuss&amp;z=15&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap f">
+    <div><img src="logo.svg" alt="GMH"><div>German Medical Help e.V. · Amtsgericht Neuss VR 2770</div><div data-i18n="foot1">Medizinische Hilfe in Krankheits- und Katastrophenfällen</div></div>
+    <div style="max-width:420px"><div data-i18n="foot2">Konzept-Entwurf von D-Bridge e.V. – Impressum und Datenschutz werden vor dem Livegang ergänzt.</div><div style="margin-top:8px"><a href="https://d-bridge.eu" target="_blank" rel="noopener">d-bridge.eu</a></div></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+const EN={draft:"Draft / concept – created by D-Bridge e.V. for German Medical Help e.V. Please review content before publishing.",n1:"About",n2:"Our work",n3:"Team",n4:"Press",n5:"Contact",donate:"Donate now",kicker:"Medical help in cases of illness and disaster",h1:"Help us <em>keep helping!</em>",heroP:"Since 2005 we have been bringing doctors, medicine and medical equipment from Neuss to places where people would otherwise get no help after illness, accidents or disasters.",more:"Learn more",s1:"founded after the Pakistan earthquake",s2:"registered non-profit, Neuss VR 2770",s3:"years of help from Neuss",s4:"supporters on Facebook",e1:"Our story",h2a:"A phone call during the earthquake became a foundation",p1:"In October 2005 an earthquake struck Pakistan. Neuss entrepreneur Khawer Klein was on the phone with his family in Islamabad when the tremors began. His family survived – many others did not.",p2:"Within days he mobilised friends and doctors: Dr. Dr. Ali Reza Ghassemi, a maxillofacial surgeon from Aachen, brought colleagues along. In mid-October the team flew to Islamabad. That is how German Medical Help was born.",q:"“I was lucky back then. My family survived. But many other people died.”",p3:"Today German Medical Help is a registered non-profit association. Every donation is meant to reach the people on the ground in full.",e2:"Our work",h2b:"What we do",lead2:"Free or low-cost treatment, equipment for clinics and fast disaster relief – with a network of doctors, partners and volunteers.",c1t:"Facial surgery",c1:"Surgical missions, especially for cleft lip and palate and after accidents – with experienced maxillofacial surgeons.",c2t:"Equipment & medicine",c2:"We pass medical equipment and medicine on to local clinics – from blood analysers to a complete dental practice.",c3t:"Disaster relief",c3:"Fast help after earthquakes and floods: relief goods, baby food, warm blankets and medical care.",c4t:"Training",c4:"Professional and financial support for local medical staff so help continues after the mission.",c5t:"Help in Germany",c5:"We pass on what is too good to throw away – such as the inventory of a department store to clubs, schools and fire brigades.",c6t:"Human rights",c6:"We support campaigns for persecuted people, most recently the Write for Rights campaign for Imaan Mazari and Hadi Ali Chattha.",sign:"Sign now →",e3:"Milestones",h2c:"20+ years of help",t1t:"Pakistan earthquake – the first mission",t1:"A team of facial surgeons from Aachen and Bad Neuenahr flies to Islamabad with Khawer Klein. German Medical Help is founded.",t2t:"Floods and dengue fever",t2:"The Punjab health department asks for blood analysers. GMH looks for donors and clinics that can give equipment.",t3t:"Registered association",t3:"German Medical Help e.V. is entered in the register at Neuss local court (VR 2770).",t4t:"Department store inventory for the region",t4:"In Neubrandenburg, GMH and the Nordkurier newspaper pass the inventory of an empty department store to dozens of local associations.",t5t:"New board",t5:"Wasiq Shabaz Khan, Naeem Mohammad and Kulwant Singh join Khawer Klein on the board.",t6t:"Dental practice & Write for Rights",t6:"GMH passes on a fully equipped dental practice from Cologne and collects signatures for Imaan Mazari and Hadi Ali Chattha.",e4:"People behind GMH",h2d:"Founders, trustee and team",r1:"Founder · Dental technician",b1:"Neuss entrepreneur with Pakistani roots. Founded German Medical Help in 2005 after the Pakistan earthquake and has led its projects ever since – from surgical missions to donating practice equipment.",r2:"Trustee · Tax lawyer",b2:"Lawyer and tax adviser from Willich. As trustee he oversees how donations are used.",r3:"Head of the medical team",b3:"Assoc. Prof., MD, DMD – maxillofacial plastic and reconstructive surgeon. Leads the surgical missions.",r4:"Co-founder · Board",b4:"On board from the very beginning and member of the board since 2025.",r5:"Board",b5:"Member of the board of German Medical Help e.V. since 2025.",e5:"Insights",h2e:"Together on the road",g1:"Team and volunteers at the GMH van",g2:"Distributing relief goods",g3:"Practice equipment for donation",g4:"Meeting of friends and supporters",g5:"Get-together in the garden",g6:"Medical technology for local clinics",g7:"Together for a good cause",e6:"Press & network",h2f:"In the press",pr1:"How the 2005 earthquake led to the foundation and why clinics in Punjab urgently needed blood analysers.",pr2:"Khawer Klein passes the inventory of an empty department store on to clubs, schools and fire brigades.",pr3t:"News from our projects",pr3:"Missions, appeals and news – for example donating a complete dental practice from Cologne.",read:"Read article →",follow:"Follow →",partners:"Partners and contacts: Weltbrücke e.V. (surgical mission in Islamabad), action medeor, Grünhelme e.V., Amnesty International (Write for Rights).",e7:"Donate",h2g:"Help us keep helping!",lead7:"Your donation funds operations, medicine and equipment for people who cannot afford treatment.",acc:"Donation account",copy:"Copy IBAN",e8:"Contact",h2h:"Get in touch",founder:"Founder / Stifter",mail:"Send e-mail",foot1:"Medical help in cases of illness and disaster",foot2:"Concept draft by D-Bridge e.V. – legal notice and privacy policy will be added before going live."};
+const DE={};document.querySelectorAll('[data-i18n]').forEach(e=>DE[e.dataset.i18n]=e.textContent);document.querySelectorAll('[data-i18n-html]').forEach(e=>DE[e.dataset.i18nHtml]=e.innerHTML);
+function setLang(l){const d=l==='en'?EN:DE;document.documentElement.lang=l;
+  document.querySelectorAll('[data-i18n]').forEach(e=>{if(d[e.dataset.i18n])e.textContent=d[e.dataset.i18n]});
+  document.querySelectorAll('[data-i18n-html]').forEach(e=>{if(d[e.dataset.i18nHtml])e.innerHTML=d[e.dataset.i18nHtml]});
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));localStorage.gmhLang=l}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+if(localStorage.gmhLang==='en')setLang('en');
+document.getElementById('copy').onclick=async e=>{await navigator.clipboard.writeText('DE84305500000093351138');const b=e.target,t=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=t,1500)};
+const lb=document.getElementById('lb');document.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{lb.firstElementChild.src=i.src;lb.classList.add('on')});lb.onclick=()=>lb.classList.remove('on');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+</script>
+<script type="module">
+import { animate } from "https://cdn.jsdelivr.net/npm/motion@11.11.13/+esm";
+window.__motion = true;
+animate(".hero .bg", { transform:["scale(1.08)","scale(1)"] }, { duration:6, easing:"ease-out" });
+</script>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</body>
+</html>

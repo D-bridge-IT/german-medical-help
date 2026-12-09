@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" role="img" aria-label="GMH – German Medical Help">
+  <defs>
+    <linearGradient id="flag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111"/><stop offset=".3333" stop-color="#111"/>
+      <stop offset=".3333" stop-color="#DD0000"/><stop offset=".6667" stop-color="#DD0000"/>
+      <stop offset=".6667" stop-color="#FFCC00"/><stop offset="1" stop-color="#FFCC00"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfd3d6"/><stop offset=".5" stop-color="#8a9095"/><stop offset="1" stop-color="#5c6166"/>
+    </linearGradient>
+  </defs>
+  <!-- GMH letters in German flag colours -->
+  <text x="2" y="122" font-family="'Archivo Black','Arial Black',Impact,sans-serif" font-size="128" font-weight="900" textLength="280" lengthAdjust="spacingAndGlyphs" fill="url(#flag)">GMH</text>
+  <!-- Bowl of Hygieia with serpent -->
+  <g fill="none" stroke="url(#steel)" stroke-linecap="round" transform="translate(-20 0)">
+    <path d="M300 62 H470 Q455 104 385 106 Q315 104 300 62 Z" fill="url(#steel)" stroke-width="2"/>
+    <path d="M385 106 V146 M360 150 H410" stroke-width="7"/>
+    <path d="M392 150 C352 128 418 110 380 88 C346 68 404 46 386 22 C378 10 360 12 356 24" stroke-width="7"/>
+    <circle cx="356" cy="25" r="7" fill="url(#steel)" stroke="none"/>
+  </g>
+  <text x="4" y="162" font-family="'Libre Baskerville','Times New Roman',serif" font-size="30" fill="#222" textLength="300" lengthAdjust="spacingAndGlyphs">GERMAN MEDICAL HELP</text>
+</svg>

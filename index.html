@@ -7,8 +7,8 @@
 <meta name="description" content="German Medical Help e.V. aus Neuss: kostenlose Gesichtschirurgie, Medizingeräte und Katastrophenhilfe – seit 2005. Helfen Sie uns weiter zu helfen!">
 <meta property="og:title" content="German Medical Help e.V. – Helfen Sie uns weiter zu helfen!">
 <meta property="og:description" content="Medizinische Hilfe in Krankheits- und Katastrophenfällen – seit 2005 aus Neuss.">
-<meta property="og:image" content="img/team-einsatz.jpg">
-<link rel="icon" href="logo.svg">
+<meta property="og:image" content="https://d-bridge-it.github.io/german-medical-help/img/banner.jpg">
+<link rel="icon" href="img/logo-gmh.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@ a{color:inherit}
 /* header */
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
-.nav .logo img{height:50px}
+.nav .logo img{height:54px}
 .nav nav{display:flex;gap:26px;font-weight:500;font-size:15px}
 .nav nav a{text-decoration:none;color:var(--muted)}
 .nav nav a:hover{color:var(--red)}
@@ -39,6 +39,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdro
 .btn.ghost{border-color:#fff;color:#fff}
 .btn.dark{background:var(--black);color:#fff}
 .menu-t{display:none;background:none;border:0;font-size:26px;cursor:pointer}
+.banner{background:#fff;border-bottom:1px solid var(--line)}
+.banner picture,.banner img{display:block;width:100%;max-width:1600px;margin:0 auto;height:auto;aspect-ratio:2000/667}
 /* hero */
 .hero{position:relative;min-height:88vh;display:flex;align-items:center;color:#fff;overflow:hidden}
 .hero .bg{position:absolute;inset:0;background:url(img/team-einsatz.jpg) center/cover}
@@ -138,7 +140,7 @@ h2{font-family:'Libre Baskerville',serif;font-size:clamp(28px,3.4vw,42px);line-h
 .map iframe{width:100%;height:100%;min-height:340px;border:0}
 footer{background:#0c0c0d;color:#9aa0a6;padding:44px 0 30px;font-size:14px}
 footer .f{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-footer img{height:44px;filter:invert(1) grayscale(1) brightness(1.6);margin-bottom:10px}
+footer img{height:54px;background:#fff;border-radius:10px;padding:6px 10px;margin-bottom:12px}
 footer a{color:#d0d0d0}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
 .reveal.in{opacity:1;transform:none}
@@ -164,7 +166,7 @@ footer a{color:#d0d0d0}
 <div class="flagbar"></div>
 <header>
   <div class="wrap nav">
-    <a href="#top" class="logo"><img src="logo.svg" alt="GMH – German Medical Help"></a>
+    <a href="#top" class="logo"><img src="img/logo-gmh.png" alt="GMH – German Medical Help"></a>
     <nav id="nav">
       <a href="#ueber" data-i18n="n1">Über uns</a>
       <a href="#hilfe" data-i18n="n2">Unsere Hilfe</a>
@@ -179,6 +181,8 @@ footer a{color:#d0d0d0}
     </div>
   </div>
 </header>
+
+<div class="banner"><picture><source srcset="img/banner.webp" type="image/webp"><img src="img/banner.jpg" width="2000" height="667" alt="GMH – German Medical Help: Helfen Sie uns weiter zu helfen!"></picture></div>
 
 <div class="hero" id="top">
   <div class="bg"></div>
@@ -318,7 +322,7 @@ footer a{color:#d0d0d0}
     <h2 class="reveal" data-i18n="h2h">Sprechen Sie uns an</h2>
     <div class="contact-grid">
       <div class="vcard reveal">
-        <img src="logo.svg" alt="GMH">
+        <img src="img/logo-gmh.png" alt="GMH">
         <div class="name"><span data-i18n="founder">Founder / Stifter</span>: <b>Khawer Klein</b></div>
         <ul>
           <li>📍 <span>Gladbacher Str. 11 · 41462 Neuss</span></li>
@@ -340,7 +344,7 @@ footer a{color:#d0d0d0}
 
 <footer>
   <div class="wrap f">
-    <div><img src="logo.svg" alt="GMH"><div>German Medical Help e.V. · Amtsgericht Neuss VR 2770</div><div data-i18n="foot1">Medizinische Hilfe in Krankheits- und Katastrophenfällen</div></div>
+    <div><img src="img/logo-gmh.png" alt="GMH"><div>German Medical Help e.V. · Amtsgericht Neuss VR 2770</div><div data-i18n="foot1">Medizinische Hilfe in Krankheits- und Katastrophenfällen</div></div>
     <div style="max-width:420px"><div data-i18n="foot2">Konzept-Entwurf von D-Bridge e.V. – Impressum und Datenschutz werden vor dem Livegang ergänzt.</div><div style="margin-top:8px"><a href="https://d-bridge.eu" target="_blank" rel="noopener">d-bridge.eu</a></div></div>
   </div>
 </footer>
